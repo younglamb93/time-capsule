@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capsule_reminder_channel">胶囊提醒</string>
+    <string name="capsule_reminder_title">随手胶囊提醒</string>
+    <string name="capsule_reminder_body">打开查看这条胶囊</string>
+</resources>

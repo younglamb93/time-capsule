@@ -1,0 +1,48 @@
+name: 功能建议 / Feature request
+description: 提出新功能、体验改进或优化方向
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎提出建议。涉及新权限、联网或较大改动的方案，请先在此讨论后再动手实现。
+
+  - type: textarea
+    id: background
+    attributes:
+      label: 需求背景与使用场景
+      description: 现在遇到什么问题，希望解决什么
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望方案
+      description: 你希望应用怎么表现，或你建议的实现思路
+    validations:
+      required: true
+
+  - type: dropdown
+    id: permission
+    attributes:
+      label: 是否涉及新增权限或联网
+      description: 应用目前不申请 INTERNET 权限，任何联网功能都需要先讨论
+      options:
+        - 否
+        - 是，需要先讨论
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 考虑过的替代方案（可选）
+
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: 是否愿意提交 Pull Request
+      options:
+        - label: 愿意提交 Pull Request

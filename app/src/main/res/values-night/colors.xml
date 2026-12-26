@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="capsule_background">#141E19</color>
+    <color name="capsule_surface">#1F2B24</color>
+    <color name="capsule_primary">#A4DBC1</color>
+    <color name="capsule_on_primary">#114635</color>
+    <color name="capsule_primary_container">#284337</color>
+    <color name="capsule_on_primary_container">#D2EEDC</color>
+    <color name="capsule_text">#E4EFE6</color>
+    <color name="capsule_muted">#BACABF</color>
+    <color name="capsule_outline">#4D6456</color>
+    <bool name="capsule_light_system_icons_background">false</bool>
+</resources>

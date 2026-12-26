@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="receive_share_title">保存到随手胶囊</string>
+    <string name="receive_share_save">保存胶囊</string>
+    <string name="receive_share_cancel">取消</string>
+    <string name="receive_share_invalid">无法读取这个分享请求</string>
+    <string name="receive_share_saved">已保存到随手胶囊</string>
+    <plurals name="receive_share_files">
+        <item quantity="one">%d 个附件</item>
+        <item quantity="other">%d 个附件</item>
+    </plurals>
+</resources>

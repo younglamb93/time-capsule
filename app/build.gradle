@@ -1,0 +1,70 @@
+plugins {
+    id 'com.android.application'
+}
+
+def releaseStore = providers.environmentVariable("IDEACAPSULE_RELEASE_KEYSTORE").orNull
+def releaseStorePassword = providers.environmentVariable("IDEACAPSULE_RELEASE_STORE_PASSWORD").orNull
+def releaseAlias = providers.environmentVariable("IDEACAPSULE_RELEASE_KEY_ALIAS").orNull
+def releaseKeyPassword = providers.environmentVariable("IDEACAPSULE_RELEASE_KEY_PASSWORD").orNull
+def canSignRelease = [releaseStore, releaseStorePassword, releaseAlias, releaseKeyPassword].every { it }
+
+android {
+    namespace 'com.ideacapsule.app'
+    compileSdk 36
+    buildToolsVersion '36.0.0'
+
+    defaultConfig {
+        applicationId 'com.ideacapsule.app'
+        minSdk 30
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+        javaCompileOptions {
+            annotationProcessorOptions {
+                arguments += ['room.schemaLocation': file('schemas').path]
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    signingConfigs {
+        if (canSignRelease) {
+            release {
+                storeFile file(releaseStore)
+                storePassword releaseStorePassword
+                keyAlias releaseAlias
+                keyPassword releaseKeyPassword
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            if (canSignRelease) signingConfig signingConfigs.release
+            minifyEnabled false
+        }
+    }
+
+    lint {
+        abortOnError true
+        checkReleaseBuilds true
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.1'
+    implementation 'androidx.core:core:1.15.0'
+    implementation 'androidx.recyclerview:recyclerview:1.4.0'
+    implementation 'com.google.android.material:material:1.13.0'
+    implementation 'androidx.room:room-runtime:2.7.2'
+    annotationProcessor 'androidx.room:room-compiler:2.7.2'
+    testImplementation 'junit:junit:4.13.2'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

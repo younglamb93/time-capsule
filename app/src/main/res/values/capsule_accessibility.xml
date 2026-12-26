@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capsule_accessibility_summary">音量键快捷记录</string>
+    <string name="capsule_accessibility_description">应你的选择监听音量键的长按和双击，呼出胶囊、文字或语音记录。按键仍交给系统处理。服务不读取屏幕内容，也不采集或上传按键。</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="speech_title">语音胶囊</string>
+    <string name="speech_voice_hint">胶囊内容</string>
+    <string name="speech_intro">使用设备端中文识别，也可以直接键入文字或添加本地录音。</string>
+    <string name="speech_no_service">此设备未提供可用的设备端识别服务。你可以保存本地录音，或通过输入法输入。</string>
+    <string name="speech_model_missing">设备未安装可用的离线中文模型。你可以保存本地录音，或通过输入法输入。</string>
+    <string name="speech_unavailable">设备端识别未能完成。请重试、保存本地录音或通过输入法输入。</string>
+    <string name="speech_permission_denied">需要麦克风权限才能使用语音。你仍可直接输入文字，或在系统应用权限中开启麦克风。</string>
+    <string name="speech_checking">正在检查设备端中文识别服务…</string>
+    <string name="speech_listening">正在聆听。识别内容会显示在下方。</string>
+    <string name="speech_finishing">正在整理识别结果…</string>
+    <string name="speech_result_ready">可以修改识别结果，再保存胶囊。</string>
+    <string name="speech_result_timeout">识别结果未按时返回。可以保存当前内容或添加本地录音。</string>
+    <string name="speech_no_match">未识别到清晰的语音。请重试或保存本地录音。</string>
+    <string name="speech_stopped">语音输入已停止，可以编辑保留的文字。</string>
+    <string name="speech_recording">正在录制本地音频，最多录制 5 分钟。</string>
+    <string name="speech_recording_ready">录音已就绪，确认后将作为胶囊的音频附件保存。</string>
+    <string name="speech_recording_discarded">未保存的录音已移除。</string>
+    <string name="speech_recording_error">未获得有效的录音，请检查麦克风权限或重试。</string>
+    <string name="speech_dictate">设备端识别</string>
+    <string name="speech_record">本地录音</string>
+    <string name="speech_stop">停止识别</string>
+    <string name="speech_stop_check">停止检查</string>
+    <string name="speech_stop_recording">停止录音</string>
+    <string name="speech_discard_recording">移除录音</string>
+    <string name="speech_cancel">取消</string>
+    <string name="speech_save">保存</string>
+    <string name="speech_saving">正在保存胶囊…</string>
+    <string name="speech_saved">胶囊已保存</string>
+    <string name="speech_save_error">保存失败。请检查可用空间，内容可再次保存。</string>
+    <string name="speech_audio_title">语音录音</string>
+    <string name="speech_audio_filename">语音录音.m4a</string>
+</resources>

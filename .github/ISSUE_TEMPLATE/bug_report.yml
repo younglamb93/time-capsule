@@ -1,0 +1,77 @@
+name: 问题反馈 / Bug report
+description: 报告应用崩溃、行为异常或系统兼容性问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请尽量填写完整信息，提交前请先搜索是否已有相同问题。
+        请勿粘贴个人笔记内容、录音、备份文件或任何密钥。
+
+  - type: input
+    id: app_version
+    attributes:
+      label: 应用版本
+      description: Release 标签或 APK 版本，例如 v1.0.0
+      placeholder: v1.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: 机型与系统版本
+      description: 例如 一加 12 / Android 16 / ColorOS 16
+      placeholder: 一加 12 / Android 16 / ColorOS 16
+    validations:
+      required: true
+
+  - type: dropdown
+    id: feature
+    attributes:
+      label: 涉及功能
+      multiple: true
+      options:
+        - 主应用（新建、列表、编辑、搜索）
+        - 悬浮手柄与悬浮面板
+        - 下拉控制中心磁贴
+        - 音量键快捷操作（无障碍）
+        - 提醒通知
+        - 语音与本地录音
+        - 分享接收
+        - 备份与恢复
+        - 其他
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开……
+        2. 点击……
+        3. 出现……
+    validations:
+      required: true
+
+  - type: textarea
+    id: result
+    attributes:
+      label: 期望结果与实际结果
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志或截图（可选）
+      description: 可通过 adb logcat 获取日志，注意隐去个人内容
+      render: shell
+
+  - type: checkboxes
+    id: help
+    attributes:
+      label: 是否愿意协助
+      options:
+        - label: 愿意协助测试修复版本
+        - label: 愿意提交 Pull Request

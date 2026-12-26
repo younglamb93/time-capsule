@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">随手胶囊</string>
+    <string name="volume_service_name">随手胶囊音量键快捷操作</string>
+    <string name="main_search">搜索标题或正文</string>
+    <string name="main_settings">设置和管理</string>
+    <string name="main_voice">语音</string>
+    <string name="main_add">新建胶囊</string>
+    <string name="main_overlay_off">开启悬浮手柄</string>
+    <string name="main_empty_title">这里还没有胶囊</string>
+    <string name="main_empty_subtitle">点击右下角的新建胶囊，记下一件事。</string>
+    <string name="main_menu_record">记录操作</string>
+    <string name="main_label_value">%1$s · %2$s</string>
+    <string name="main_permitted">已开启</string>
+    <string name="main_not_permitted">未开启</string>
+    <string name="main_created_at">创建于 %1$s</string>
+    <string name="main_reminder_at">提醒时间 %1$s</string>
+    <string name="main_open_attachment">打开附件 · %1$s</string>
+    <string name="main_category_name">分类 · %1$s</string>
+    <string name="main_slider_value">%1$s · %2$d%3$s</string>
+    <string name="main_clear_trash">清空回收站</string>
+</resources>

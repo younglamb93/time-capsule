@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.IdeaCapsule" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/capsule_primary</item>
+        <item name="colorOnPrimary">@color/capsule_on_primary</item>
+        <item name="colorPrimaryContainer">@color/capsule_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/capsule_on_primary_container</item>
+        <item name="colorSurface">@color/capsule_surface</item>
+        <item name="colorOnSurface">@color/capsule_text</item>
+        <item name="colorOnSurfaceVariant">@color/capsule_muted</item>
+        <item name="colorOutline">@color/capsule_outline</item>
+        <item name="android:colorBackground">@color/capsule_background</item>
+        <item name="android:windowBackground">@color/capsule_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/capsule_light_system_icons_background</item>
+        <item name="android:windowLightNavigationBar">@bool/capsule_light_system_icons_background</item>
+    </style>
+</resources>
