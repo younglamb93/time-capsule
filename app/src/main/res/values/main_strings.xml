@@ -1,6 +1,6 @@
 <resources>
-    <string name="app_name">随手胶囊</string>
-    <string name="volume_service_name">随手胶囊音量键快捷操作</string>
+    <string name="app_name">时间胶囊</string>
+    <string name="volume_service_name">时间胶囊音量键快捷操作</string>
     <string name="main_search">搜索标题或正文</string>
     <string name="main_settings">设置和管理</string>
     <string name="main_voice">语音</string>

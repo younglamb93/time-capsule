@@ -100,8 +100,8 @@ public final class AccessSettingsActivity extends AppCompatActivity {
         key("音量减双击", Preferences.KEY_DOWN_DOUBLE, VolumeKeyService.ACTION_NEW);
 
         heading("ColorOS 手动配置", 20);
-        description("在系统设置搜索「自启动」「后台耗电管理」，允许随手胶囊自启动和后台活动。"
-                + "在最近任务中找到随手胶囊，打开卡片菜单并锁定。各版本入口名称可能不同，应用无法读取这些开关。");
+        description("在系统设置搜索「自启动」「后台耗电管理」，允许时间胶囊自启动和后台活动。"
+                + "在最近任务中找到时间胶囊，打开卡片菜单并锁定。各版本入口名称可能不同，应用无法读取这些开关。");
         MaterialButton details = new MaterialButton(this);
         details.setText("打开应用详情");
         details.setOnClickListener(view -> appDetails(this));

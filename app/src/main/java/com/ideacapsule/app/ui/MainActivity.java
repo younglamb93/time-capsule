@@ -210,7 +210,7 @@ public final class MainActivity extends AppCompatActivity {
             preferences.edit().putBoolean(Preferences.OVERLAY_ENABLED, true).apply();
             new MaterialAlertDialogBuilder(this)
                     .setTitle("开启悬浮手柄")
-                    .setMessage("允许随手胶囊显示在其他应用上层，即可在当前应用中展开记录面板。")
+                    .setMessage("允许时间胶囊显示在其他应用上层，即可在当前应用中展开记录面板。")
                     .setNegativeButton("取消", (dialog, which) ->
                             preferences.edit().putBoolean(Preferences.OVERLAY_ENABLED, false).apply())
                     .setOnCancelListener(dialog ->

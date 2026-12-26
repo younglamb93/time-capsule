@@ -105,7 +105,7 @@ public final class BackupManager {
             byCapsule.computeIfAbsent(attachment.capsuleId, key -> new ArrayList<>()).add(attachment);
         }
         try (Writer out = destination(context, destination)) {
-            out.write("# 随手胶囊\n\n");
+            out.write("# 时间胶囊\n\n");
             for (Capsule capsule : snapshot.capsules) {
                 String heading = oneLine(capsule.title);
                 if (heading.isEmpty()) {

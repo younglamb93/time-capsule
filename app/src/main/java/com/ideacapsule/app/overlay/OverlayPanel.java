@@ -329,6 +329,8 @@ final class OverlayPanel {
         }
         ChipGroup actions = view.findViewById(R.id.overlay_detail_actions);
         showPrimaryActions(capsule, actions);
+        View collapse = view.findViewById(R.id.overlay_detail_collapse);
+        collapse.setOnClickListener(clicked -> collapseExpanded());
     }
 
     private void collapseExpanded() {

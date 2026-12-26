@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="overlay_handle">打开随手胶囊</string>
-    <string name="overlay_recent">随手胶囊</string>
+    <string name="overlay_handle">打开时间胶囊</string>
+    <string name="overlay_recent">时间胶囊</string>
     <string name="overlay_trash">回收站</string>
     <string name="overlay_settings">主应用</string>
     <string name="overlay_close">收起</string>
@@ -48,10 +48,10 @@
     <string name="overlay_status_urgent">紧急</string>
     <string name="overlay_status_archive">已归档</string>
     <string name="overlay_channel">侧边手柄</string>
-    <string name="overlay_notification">随手胶囊侧边手柄已开启</string>
+    <string name="overlay_notification">时间胶囊侧边手柄已开启</string>
     <string name="overlay_notification_body">随时在屏幕侧边记录想法</string>
     <string name="overlay_turn_off">关闭手柄</string>
-    <string name="overlay_cannot_voice">无法打开语音记录，请在随手胶囊内重试。</string>
+    <string name="overlay_cannot_voice">无法打开语音记录，请在时间胶囊内重试。</string>
     <string name="overlay_start_failed">无法显示悬浮手柄，请检查悬浮窗权限和后台运行设置。</string>
     <string name="overlay_tile_subtitle">呼出记录面板</string>
     <string name="overlay_untitled">无标题</string>

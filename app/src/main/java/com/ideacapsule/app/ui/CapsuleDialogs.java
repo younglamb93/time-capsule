@@ -261,7 +261,7 @@ final class CapsuleDialogs {
         preferences.edit().putBoolean(Preferences.EXACT_REMINDER_PROMPTED, true).apply();
         new MaterialAlertDialogBuilder(activity)
                 .setTitle("开启精确提醒")
-                .setMessage("未开启精确提醒时，提醒可能延迟几分钟送达。可在系统设置中为随手胶囊开启「闹钟和提醒」。")
+                .setMessage("未开启精确提醒时，提醒可能延迟几分钟送达。可在系统设置中为时间胶囊开启「闹钟和提醒」。")
                 .setNegativeButton("暂不开启", null)
                 .setPositiveButton("去开启", (ignored, which) ->
                         AccessSettingsActivity.openExactAlarmSettings(activity))
